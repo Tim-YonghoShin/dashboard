@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:08:52.839830+09:00",
+  "updated_at": "2026-11-29T23:38:35.407106+09:00",
   "items": [
     {
       "id": "kospi",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 104.01,
+      "price": 104.035,
       "prev_close": 103.81,
-      "change": 0.2,
-      "change_pct": 0.193
+      "change": 0.225,
+      "change_pct": 0.217
     },
     {
       "id": "wti",
@@ -165,10 +165,10 @@
       "hero": false,
       "description": "금 선물가격. 대표적인 안전자산으로 인플레이션 헤지·달러 약세 시 강세를 보이는 경향.",
       "unit": null,
-      "price": 3639.6001,
+      "price": 3668.5,
       "prev_close": 3620.3999,
-      "change": 19.2002,
-      "change_pct": 0.53
+      "change": 48.1001,
+      "change_pct": 1.329
     },
     {
       "id": "vix",
