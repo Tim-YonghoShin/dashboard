@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:31:12.176675+09:00",
+  "updated_at": "2026-12-12T21:38:10.379599+09:00",
   "items": [
     {
       "id": "kospi",
@@ -9,9 +9,9 @@
       "hero": true,
       "description": "한국거래소 유가증권시장 상장 전종목을 시가총액 가중으로 산출하는 한국 대표 주가지수.",
       "unit": null,
-      "price": 5064.32,
+      "price": 5064.3198,
       "prev_close": 5370.6699,
-      "change": -306.3499,
+      "change": -306.3501,
       "change_pct": -5.704
     },
     {
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1324.97,
+      "price": 1323.7,
       "prev_close": 1328.11,
-      "change": -3.14,
-      "change_pct": -0.236
+      "change": -4.41,
+      "change_pct": -0.332
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 161.37,
+      "price": 161.56,
       "prev_close": 161.614,
-      "change": -0.244,
-      "change_pct": -0.151
+      "change": -0.054,
+      "change_pct": -0.033
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 105.493,
+      "price": 105.51,
       "prev_close": 105.634,
-      "change": -0.141,
-      "change_pct": -0.133
+      "change": -0.124,
+      "change_pct": -0.117
     },
     {
       "id": "wti",
@@ -152,10 +152,10 @@
       "hero": true,
       "description": "서부텍사스산 원유 선물가격. 미국 원유 벤치마크이며 글로벌 인플레이션·에너지 비용에 직결.",
       "unit": null,
-      "price": 76.95,
+      "price": 77.2,
       "prev_close": 79.81,
-      "change": -2.86,
-      "change_pct": -3.584
+      "change": -2.61,
+      "change_pct": -3.27
     },
     {
       "id": "gold",
@@ -165,10 +165,10 @@
       "hero": false,
       "description": "금 선물가격. 대표적인 안전자산으로 인플레이션 헤지·달러 약세 시 강세를 보이는 경향.",
       "unit": null,
-      "price": 3753.3999,
+      "price": 3743.7,
       "prev_close": 3672.5,
-      "change": 80.8999,
-      "change_pct": 2.203
+      "change": 71.2,
+      "change_pct": 1.939
     },
     {
       "id": "vix",
@@ -191,10 +191,10 @@
       "hero": false,
       "description": "미국 국채 옵션 기반 변동성 지수. 채권시장판 VIX로, 금리시장 불안 정도를 나타냄.",
       "unit": null,
-      "price": 87.5938,
+      "price": 87.59,
       "prev_close": 86.0651,
-      "change": 1.5287,
-      "change_pct": 1.776
+      "change": 1.5249,
+      "change_pct": 1.772
     },
     {
       "id": "spgsci",
@@ -204,9 +204,9 @@
       "hero": false,
       "description": "에너지·금속·농산물 등을 포괄하는 대표적 원자재 종합지수. 에너지(특히 원유) 비중이 매우 큼.",
       "unit": null,
-      "price": 620.3981,
+      "price": 620.4,
       "prev_close": 641.0158,
-      "change": -20.6177,
+      "change": -20.6158,
       "change_pct": -3.216
     },
     {
@@ -217,10 +217,10 @@
       "hero": false,
       "description": "유가·미국채10년금리·달러인덱스를 각각 표준화(z-score)해 평균한 자체 합성지수. 공식 지수가 아니라 이 대시보드에서 직접 계산한 값이며, 값이 높을수록 '유가·금리·달러가 동시에 평균보다 높은(매크로 긴축적인)' 국면임을 뜻함.",
       "unit": "zscore",
-      "price": 0.3218,
-      "prev_close": 0.2998,
-      "change": 0.022,
-      "change_pct": 7.338
+      "price": 0.2489,
+      "prev_close": 0.3218,
+      "change": -0.0729,
+      "change_pct": -22.654
     },
     {
       "id": "samsung",
