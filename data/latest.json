@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:38:10.379599+09:00",
+  "updated_at": "2026-12-13T16:07:50.115786+09:00",
   "items": [
     {
       "id": "kospi",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 105.51,
+      "price": 105.493,
       "prev_close": 105.634,
-      "change": -0.124,
-      "change_pct": -0.117
+      "change": -0.141,
+      "change_pct": -0.133
     },
     {
       "id": "wti",
