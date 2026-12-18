@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:53:38.575077+09:00",
+  "updated_at": "2026-12-18T20:40:50.422566+09:00",
   "items": [
     {
       "id": "kospi",
@@ -9,10 +9,10 @@
       "hero": true,
       "description": "한국거래소 유가증권시장 상장 전종목을 시가총액 가중으로 산출하는 한국 대표 주가지수.",
       "unit": null,
-      "price": 5161.7402,
+      "price": 5150.48,
       "prev_close": 5142.77,
-      "change": 18.9702,
-      "change_pct": 0.369
+      "change": 7.71,
+      "change_pct": 0.15
     },
     {
       "id": "kosdaq",
@@ -22,10 +22,10 @@
       "hero": false,
       "description": "코스닥시장 상장 중소·벤처·기술주 중심 지수. 코스피보다 변동성이 크고 성장주 비중이 높음.",
       "unit": null,
-      "price": 750.82,
+      "price": 746.92,
       "prev_close": 741.0,
-      "change": 9.82,
-      "change_pct": 1.325
+      "change": 5.92,
+      "change_pct": 0.799
     },
     {
       "id": "sp500",
@@ -48,9 +48,9 @@
       "hero": true,
       "description": "나스닥거래소 상장 전종목 지수. 대형 기술주 비중이 커서 기술주 심리를 잘 반영.",
       "unit": null,
-      "price": 24420.1758,
+      "price": 24420.1797,
       "prev_close": 23429.2773,
-      "change": 990.8984,
+      "change": 990.9023,
       "change_pct": 4.229
     },
     {
@@ -101,9 +101,9 @@
       "description": "만기 20년 이상 미국 장기국채에 투자하는 iShares ETF. 금리와 반대로 움직여 장기금리 프록시로 활용.",
       "unit": null,
       "price": 80.58,
-      "prev_close": 81.36,
-      "change": -0.78,
-      "change_pct": -0.959
+      "prev_close": 80.64,
+      "change": -0.06,
+      "change_pct": -0.074
     },
     {
       "id": "usdkrw",
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1342.98,
-      "prev_close": 1340.13,
-      "change": 2.85,
-      "change_pct": 0.213
+      "price": 1345.96,
+      "prev_close": 1339.96,
+      "change": 6.0,
+      "change_pct": 0.448
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 161.255,
-      "prev_close": 161.508,
-      "change": -0.253,
-      "change_pct": -0.157
+      "price": 161.423,
+      "prev_close": 161.496,
+      "change": -0.073,
+      "change_pct": -0.045
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 105.949,
-      "prev_close": 106.486,
-      "change": -0.537,
-      "change_pct": -0.504
+      "price": 106.116,
+      "prev_close": 105.968,
+      "change": 0.148,
+      "change_pct": 0.14
     },
     {
       "id": "wti",
@@ -152,10 +152,10 @@
       "hero": true,
       "description": "서부텍사스산 원유 선물가격. 미국 원유 벤치마크이며 글로벌 인플레이션·에너지 비용에 직결.",
       "unit": null,
-      "price": 80.6,
-      "prev_close": 79.92,
-      "change": 0.68,
-      "change_pct": 0.851
+      "price": 80.14,
+      "prev_close": 80.57,
+      "change": -0.43,
+      "change_pct": -0.534
     },
     {
       "id": "gold",
@@ -165,10 +165,10 @@
       "hero": false,
       "description": "금 선물가격. 대표적인 안전자산으로 인플레이션 헤지·달러 약세 시 강세를 보이는 경향.",
       "unit": null,
-      "price": 3697.0,
-      "prev_close": 3695.3,
-      "change": 1.7,
-      "change_pct": 0.046
+      "price": 3668.7,
+      "prev_close": 3690.8,
+      "change": -22.1001,
+      "change_pct": -0.599
     },
     {
       "id": "vix",
@@ -178,10 +178,10 @@
       "hero": false,
       "description": "S&P500 옵션 가격에서 역산한 향후 30일 예상 변동성. '공포지수'로 불리며 시장 불안심리가 커지면 급등.",
       "unit": null,
-      "price": 20.38,
-      "prev_close": 23.75,
-      "change": -3.37,
-      "change_pct": -14.189
+      "price": 20.86,
+      "prev_close": 20.39,
+      "change": 0.47,
+      "change_pct": 2.305
     },
     {
       "id": "move",
@@ -191,10 +191,10 @@
       "hero": false,
       "description": "미국 국채 옵션 기반 변동성 지수. 채권시장판 VIX로, 금리시장 불안 정도를 나타냄.",
       "unit": null,
-      "price": 87.8418,
+      "price": 87.84,
       "prev_close": 86.5457,
-      "change": 1.2961,
-      "change_pct": 1.498
+      "change": 1.2943,
+      "change_pct": 1.496
     },
     {
       "id": "spgsci",
@@ -230,10 +230,10 @@
       "hero": false,
       "description": "한국 시가총액 1위 반도체·전자 기업. 코스피 지수에 대한 영향력이 압도적으로 큼.",
       "unit": null,
-      "price": 178700.0,
+      "price": 178100.0,
       "prev_close": 178600.0,
-      "change": 100.0,
-      "change_pct": 0.056
+      "change": -500.0,
+      "change_pct": -0.28
     },
     {
       "id": "skhynix",
@@ -243,10 +243,10 @@
       "hero": false,
       "description": "메모리 반도체(D램·낸드) 전문 기업. 반도체 업황·AI 수요에 민감.",
       "unit": null,
-      "price": 1223500.0,
+      "price": 1225000.0,
       "prev_close": 1222500.0,
-      "change": 1000.0,
-      "change_pct": 0.082
+      "change": 2500.0,
+      "change_pct": 0.204
     },
     {
       "id": "apple",
@@ -257,9 +257,9 @@
       "description": "아이폰 등 하드웨어와 서비스를 판매하는 미국 대형 기술주. 시가총액 최상위권.",
       "unit": null,
       "price": 328.73,
-      "prev_close": 327.1588,
-      "change": 1.5712,
-      "change_pct": 0.48
+      "prev_close": 329.6835,
+      "change": -0.9535,
+      "change_pct": -0.289
     },
     {
       "id": "nvidia",
@@ -270,9 +270,9 @@
       "description": "AI·데이터센터용 GPU 시장을 주도하는 반도체 기업. AI 테마 심리를 대표.",
       "unit": null,
       "price": 137.77,
-      "prev_close": 124.8995,
-      "change": 12.8705,
-      "change_pct": 10.305
+      "prev_close": 135.04,
+      "change": 2.73,
+      "change_pct": 2.022
     },
     {
       "id": "tesla",
@@ -283,9 +283,9 @@
       "description": "전기차·자율주행·에너지저장 기업. 밸류에이션 변동성이 크고 CEO 이슈에 민감.",
       "unit": null,
       "price": 376.03,
-      "prev_close": 365.45,
-      "change": 10.58,
-      "change_pct": 2.895
+      "prev_close": 374.75,
+      "change": 1.28,
+      "change_pct": 0.342
     }
   ]
 }
