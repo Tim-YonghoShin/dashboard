@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:32:40.484739+09:00",
+  "updated_at": "2026-12-20T20:16:25.711285+09:00",
   "items": [
     {
       "id": "kospi",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 106.29,
+      "price": 106.441,
       "prev_close": 105.968,
-      "change": 0.322,
-      "change_pct": 0.304
+      "change": 0.473,
+      "change_pct": 0.446
     },
     {
       "id": "wti",
@@ -152,10 +152,10 @@
       "hero": true,
       "description": "서부텍사스산 원유 선물가격. 미국 원유 벤치마크이며 글로벌 인플레이션·에너지 비용에 직결.",
       "unit": null,
-      "price": 81.25,
+      "price": 80.69,
       "prev_close": 80.57,
-      "change": 0.68,
-      "change_pct": 0.844
+      "change": 0.12,
+      "change_pct": 0.149
     },
     {
       "id": "gold",
