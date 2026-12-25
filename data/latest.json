@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:15:53.478201+09:00",
+  "updated_at": "2026-12-25T12:35:21.657647+09:00",
   "items": [
     {
       "id": "kospi",
@@ -9,9 +9,9 @@
       "hero": true,
       "description": "한국거래소 유가증권시장 상장 전종목을 시가총액 가중으로 산출하는 한국 대표 주가지수.",
       "unit": null,
-      "price": 5246.43,
+      "price": 5246.4302,
       "prev_close": 5227.3198,
-      "change": 19.1102,
+      "change": 19.1104,
       "change_pct": 0.366
     },
     {
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1333.23,
-      "prev_close": 1337.12,
-      "change": -3.89,
-      "change_pct": -0.291
+      "price": 1333.1,
+      "prev_close": 1332.98,
+      "change": 0.12,
+      "change_pct": 0.009
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 161.954,
-      "prev_close": 161.814,
-      "change": 0.14,
-      "change_pct": 0.087
+      "price": 161.866,
+      "prev_close": 161.92,
+      "change": -0.054,
+      "change_pct": -0.033
     },
     {
       "id": "dxy",
@@ -217,10 +217,10 @@
       "hero": false,
       "description": "유가·미국채10년금리·달러인덱스를 각각 표준화(z-score)해 평균한 자체 합성지수. 공식 지수가 아니라 이 대시보드에서 직접 계산한 값이며, 값이 높을수록 '유가·금리·달러가 동시에 평균보다 높은(매크로 긴축적인)' 국면임을 뜻함.",
       "unit": "zscore",
-      "price": 0.3394,
-      "prev_close": 0.3744,
-      "change": -0.035,
-      "change_pct": -9.348
+      "price": 0.3289,
+      "prev_close": 0.3411,
+      "change": -0.0122,
+      "change_pct": -3.577
     },
     {
       "id": "samsung",
