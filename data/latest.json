@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:35:21.657647+09:00",
+  "updated_at": "2026-12-25T21:43:49.419725+09:00",
   "items": [
     {
       "id": "kospi",
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1333.1,
+      "price": 1342.13,
       "prev_close": 1332.98,
-      "change": 0.12,
-      "change_pct": 0.009
+      "change": 9.15,
+      "change_pct": 0.686
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 161.866,
+      "price": 161.8,
       "prev_close": 161.92,
-      "change": -0.054,
-      "change_pct": -0.033
+      "change": -0.12,
+      "change_pct": -0.074
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 106.064,
+      "price": 106.06,
       "prev_close": 106.262,
-      "change": -0.198,
-      "change_pct": -0.186
+      "change": -0.202,
+      "change_pct": -0.19
     },
     {
       "id": "wti",
@@ -191,10 +191,10 @@
       "hero": false,
       "description": "미국 국채 옵션 기반 변동성 지수. 채권시장판 VIX로, 금리시장 불안 정도를 나타냄.",
       "unit": null,
-      "price": 82.7331,
+      "price": 82.73,
       "prev_close": 85.0662,
-      "change": -2.3331,
-      "change_pct": -2.743
+      "change": -2.3362,
+      "change_pct": -2.746
     },
     {
       "id": "spgsci",
@@ -204,10 +204,10 @@
       "hero": false,
       "description": "에너지·금속·농산물 등을 포괄하는 대표적 원자재 종합지수. 에너지(특히 원유) 비중이 매우 큼.",
       "unit": null,
-      "price": 632.7969,
+      "price": 632.8,
       "prev_close": 635.6625,
-      "change": -2.8656,
-      "change_pct": -0.451
+      "change": -2.8625,
+      "change_pct": -0.45
     },
     {
       "id": "macro_composite",
