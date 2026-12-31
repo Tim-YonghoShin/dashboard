@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:00:37.391322+09:00",
+  "updated_at": "2026-12-31T22:35:16.241266+09:00",
   "items": [
     {
       "id": "kospi",
@@ -48,9 +48,9 @@
       "hero": true,
       "description": "나스닥거래소 상장 전종목 지수. 대형 기술주 비중이 커서 기술주 심리를 잘 반영.",
       "unit": null,
-      "price": 24729.8184,
+      "price": 24729.8203,
       "prev_close": 24935.9473,
-      "change": -206.1289,
+      "change": -206.127,
       "change_pct": -0.827
     },
     {
@@ -101,9 +101,9 @@
       "description": "만기 20년 이상 미국 장기국채에 투자하는 iShares ETF. 금리와 반대로 움직여 장기금리 프록시로 활용.",
       "unit": null,
       "price": 79.17,
-      "prev_close": 79.46,
-      "change": -0.29,
-      "change_pct": -0.365
+      "prev_close": 78.9695,
+      "change": 0.2005,
+      "change_pct": 0.254
     },
     {
       "id": "usdkrw",
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1329.9,
-      "prev_close": 1334.6899,
-      "change": -4.7899,
-      "change_pct": -0.359
+      "price": 1329.6801,
+      "prev_close": 1334.4301,
+      "change": -4.75,
+      "change_pct": -0.356
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 162.34,
-      "prev_close": 162.387,
-      "change": -0.047,
-      "change_pct": -0.029
+      "price": 162.662,
+      "prev_close": 162.439,
+      "change": 0.223,
+      "change_pct": 0.137
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 107.019,
-      "prev_close": 106.758,
-      "change": 0.261,
-      "change_pct": 0.244
+      "price": 107.171,
+      "prev_close": 106.999,
+      "change": 0.172,
+      "change_pct": 0.161
     },
     {
       "id": "vix",
@@ -152,10 +152,10 @@
       "hero": false,
       "description": "S&P500 옵션 가격에서 역산한 향후 30일 예상 변동성. '공포지수'로 불리며 시장 불안심리가 커지면 급등.",
       "unit": null,
-      "price": 16.82,
-      "prev_close": 15.55,
-      "change": 1.27,
-      "change_pct": 8.167
+      "price": 17.95,
+      "prev_close": 16.81,
+      "change": 1.14,
+      "change_pct": 6.782
     },
     {
       "id": "move",
@@ -165,10 +165,10 @@
       "hero": false,
       "description": "미국 국채 옵션 기반 변동성 지수. 채권시장판 VIX로, 금리시장 불안 정도를 나타냄.",
       "unit": null,
-      "price": 88.6419,
+      "price": 88.64,
       "prev_close": 89.1457,
-      "change": -0.5038,
-      "change_pct": -0.565
+      "change": -0.5057,
+      "change_pct": -0.567
     },
     {
       "id": "spgsci",
@@ -178,10 +178,10 @@
       "hero": false,
       "description": "에너지·금속·농산물 등을 포괄하는 대표적 원자재 종합지수. 에너지(특히 원유) 비중이 매우 큼.",
       "unit": null,
-      "price": 609.45,
+      "price": 609.454,
       "prev_close": 620.2342,
-      "change": -10.7842,
-      "change_pct": -1.739
+      "change": -10.7802,
+      "change_pct": -1.738
     },
     {
       "id": "macro_composite",
@@ -231,9 +231,9 @@
       "description": "아이폰 등 하드웨어와 서비스를 판매하는 미국 대형 기술주. 시가총액 최상위권.",
       "unit": null,
       "price": 339.98,
-      "prev_close": 342.76,
-      "change": -2.78,
-      "change_pct": -0.811
+      "prev_close": 339.8399,
+      "change": 0.1401,
+      "change_pct": 0.041
     },
     {
       "id": "nvidia",
@@ -244,9 +244,9 @@
       "description": "AI·데이터센터용 GPU 시장을 주도하는 반도체 기업. AI 테마 심리를 대표.",
       "unit": null,
       "price": 136.67,
-      "prev_close": 139.7114,
-      "change": -3.0414,
-      "change_pct": -2.177
+      "prev_close": 135.9458,
+      "change": 0.7242,
+      "change_pct": 0.533
     },
     {
       "id": "tesla",
@@ -257,9 +257,9 @@
       "description": "전기차·자율주행·에너지저장 기업. 밸류에이션 변동성이 크고 CEO 이슈에 민감.",
       "unit": null,
       "price": 387.54,
-      "prev_close": 383.15,
-      "change": 4.39,
-      "change_pct": 1.146
+      "prev_close": 386.6,
+      "change": 0.94,
+      "change_pct": 0.243
     }
   ]
 }
