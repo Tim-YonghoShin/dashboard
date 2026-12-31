@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:01:59.807358+09:00",
+  "updated_at": "2026-12-31T13:00:37.391322+09:00",
   "items": [
     {
       "id": "kospi",
@@ -9,9 +9,9 @@
       "hero": true,
       "description": "한국거래소 유가증권시장 상장 전종목을 시가총액 가중으로 산출하는 한국 대표 주가지수.",
       "unit": null,
-      "price": 5177.8,
+      "price": 5177.7998,
       "prev_close": 5225.25,
-      "change": -47.45,
+      "change": -47.4502,
       "change_pct": -0.908
     },
     {
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1334.77,
-      "prev_close": 1331.42,
-      "change": 3.35,
-      "change_pct": 0.252
+      "price": 1329.9,
+      "prev_close": 1334.6899,
+      "change": -4.7899,
+      "change_pct": -0.359
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 162.395,
-      "prev_close": 162.729,
-      "change": -0.334,
-      "change_pct": -0.205
+      "price": 162.34,
+      "prev_close": 162.387,
+      "change": -0.047,
+      "change_pct": -0.029
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 106.957,
+      "price": 107.019,
       "prev_close": 106.758,
-      "change": 0.199,
-      "change_pct": 0.186
+      "change": 0.261,
+      "change_pct": 0.244
     },
     {
       "id": "vix",
@@ -178,10 +178,10 @@
       "hero": false,
       "description": "에너지·금속·농산물 등을 포괄하는 대표적 원자재 종합지수. 에너지(특히 원유) 비중이 매우 큼.",
       "unit": null,
-      "price": 609.454,
+      "price": 609.45,
       "prev_close": 620.2342,
-      "change": -10.7802,
-      "change_pct": -1.738
+      "change": -10.7842,
+      "change_pct": -1.739
     },
     {
       "id": "macro_composite",
@@ -191,10 +191,10 @@
       "hero": false,
       "description": "유가·미국채10년금리·달러인덱스를 각각 표준화(z-score)해 평균한 자체 합성지수. 공식 지수가 아니라 이 대시보드에서 직접 계산한 값이며, 값이 높을수록 '유가·금리·달러가 동시에 평균보다 높은(매크로 긴축적인)' 국면임을 뜻함.",
       "unit": "zscore",
-      "price": 0.3163,
-      "prev_close": 0.3237,
-      "change": -0.0074,
-      "change_pct": -2.286
+      "price": 0.3107,
+      "prev_close": 0.3236,
+      "change": -0.0129,
+      "change_pct": -3.986
     },
     {
       "id": "samsung",
