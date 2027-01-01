@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:54:44.559308+09:00",
+  "updated_at": "2027-01-01T13:16:47.794173+09:00",
   "items": [
     {
       "id": "kospi",
@@ -61,9 +61,9 @@
       "hero": false,
       "description": "미국 우량주 30종목의 주가평균식 지수. 역사가 가장 길지만 종목 수가 적어 대표성은 S&P500보다 낮음.",
       "unit": null,
-      "price": 49520.7812,
+      "price": 49520.8008,
       "prev_close": 49962.9492,
-      "change": -442.168,
+      "change": -442.1484,
       "change_pct": -0.885
     },
     {
@@ -113,10 +113,10 @@
       "hero": true,
       "description": "미국 달러 대비 원화 환율. 원화 가치가 오르면(환율 하락) 원/달러 값이 낮아짐.",
       "unit": null,
-      "price": 1330.3,
-      "prev_close": 1334.4301,
-      "change": -4.13,
-      "change_pct": -0.309
+      "price": 1326.8,
+      "prev_close": 1330.3101,
+      "change": -3.51,
+      "change_pct": -0.264
     },
     {
       "id": "usdjpy",
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 162.75,
-      "prev_close": 162.439,
-      "change": 0.311,
-      "change_pct": 0.191
+      "price": 162.864,
+      "prev_close": 162.75,
+      "change": 0.114,
+      "change_pct": 0.07
     },
     {
       "id": "dxy",
@@ -139,10 +139,10 @@
       "hero": false,
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
-      "price": 107.449,
-      "prev_close": 106.999,
-      "change": 0.45,
-      "change_pct": 0.421
+      "price": 107.44,
+      "prev_close": 106.758,
+      "change": 0.682,
+      "change_pct": 0.639
     },
     {
       "id": "vix",
@@ -165,10 +165,10 @@
       "hero": false,
       "description": "미국 국채 옵션 기반 변동성 지수. 채권시장판 VIX로, 금리시장 불안 정도를 나타냄.",
       "unit": null,
-      "price": 100.2939,
+      "price": 100.29,
       "prev_close": 89.7153,
-      "change": 10.5786,
-      "change_pct": 11.791
+      "change": 10.5747,
+      "change_pct": 11.787
     },
     {
       "id": "spgsci",
@@ -178,10 +178,10 @@
       "hero": false,
       "description": "에너지·금속·농산물 등을 포괄하는 대표적 원자재 종합지수. 에너지(특히 원유) 비중이 매우 큼.",
       "unit": null,
-      "price": 630.4716,
+      "price": 630.47,
       "prev_close": 609.454,
-      "change": 21.0176,
-      "change_pct": 3.449
+      "change": 21.016,
+      "change_pct": 3.448
     },
     {
       "id": "macro_composite",
@@ -191,10 +191,10 @@
       "hero": false,
       "description": "유가·미국채10년금리·달러인덱스를 각각 표준화(z-score)해 평균한 자체 합성지수. 공식 지수가 아니라 이 대시보드에서 직접 계산한 값이며, 값이 높을수록 '유가·금리·달러가 동시에 평균보다 높은(매크로 긴축적인)' 국면임을 뜻함.",
       "unit": "zscore",
-      "price": 0.3107,
-      "prev_close": 0.3236,
-      "change": -0.0129,
-      "change_pct": -3.986
+      "price": 0.3775,
+      "prev_close": 0.2923,
+      "change": 0.0852,
+      "change_pct": 29.148
     },
     {
       "id": "samsung",
