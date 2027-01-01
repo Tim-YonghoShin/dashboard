@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:16:47.794173+09:00",
+  "updated_at": "2027-01-01T23:02:26.944204+09:00",
   "items": [
     {
       "id": "kospi",
@@ -48,9 +48,9 @@
       "hero": true,
       "description": "나스닥거래소 상장 전종목 지수. 대형 기술주 비중이 커서 기술주 심리를 잘 반영.",
       "unit": null,
-      "price": 24493.168,
+      "price": 24493.1699,
       "prev_close": 24727.4688,
-      "change": -234.3008,
+      "change": -234.2988,
       "change_pct": -0.948
     },
     {
@@ -61,9 +61,9 @@
       "hero": false,
       "description": "미국 우량주 30종목의 주가평균식 지수. 역사가 가장 길지만 종목 수가 적어 대표성은 S&P500보다 낮음.",
       "unit": null,
-      "price": 49520.8008,
+      "price": 49520.7812,
       "prev_close": 49962.9492,
-      "change": -442.1484,
+      "change": -442.168,
       "change_pct": -0.885
     },
     {
@@ -126,10 +126,10 @@
       "hero": false,
       "description": "미국 달러 대비 일본 엔화 환율. 엔캐리트레이드·일본은행 통화정책과 밀접하게 연동.",
       "unit": null,
-      "price": 162.864,
+      "price": 162.55,
       "prev_close": 162.75,
-      "change": 0.114,
-      "change_pct": 0.07
+      "change": -0.2,
+      "change_pct": -0.123
     },
     {
       "id": "dxy",
@@ -140,9 +140,9 @@
       "description": "유로·엔·파운드 등 주요 6개 통화 대비 달러 가치를 가중평균한 지수. 달러 전반의 강약을 나타냄.",
       "unit": null,
       "price": 107.44,
-      "prev_close": 106.758,
-      "change": 0.682,
-      "change_pct": 0.639
+      "prev_close": 106.999,
+      "change": 0.441,
+      "change_pct": 0.412
     },
     {
       "id": "vix",
